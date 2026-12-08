@@ -104,7 +104,7 @@ Ferramentas opcionais só aparecem se o binário estiver instalado.
  
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/Nicolasnat/NEXUS.git
+git clone https://github.com/Nicolasnat/N.E.X.U.S.git
 cd NEXUS
  
 # 2. Crie e ative um ambiente virtual
